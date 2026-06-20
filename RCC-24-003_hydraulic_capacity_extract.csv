@@ -1,0 +1,73 @@
+hydraulic_model_run,culvert_id,road_name,station_m,station_label,event,annual_exceedance_probability,catchment_area_ha,impervious_percent,inventory_diameter_mm,model_barrel_count,design_flow_cms,barrel_capacity_cms,capacity_utilisation_percent,headwater_level_m,freeboard_m,modelled_tailwater_m,hydraulic_status,diameter_required_for_25yr_mm,data_quality
+HCE-2026-05-12,RCC-01,Mill Creek Road,185,0+185.00,2yr,0.5,9.89,7.5,450,1,1.17,0.26,450.0,103.243,-0.303,102.1,over capacity,450,review high flow
+HCE-2026-05-12,RCC-01,Mill Creek Road,185,0+185.00,10yr,0.1,9.89,7.5,450,1,1.69,0.26,650.0,103.603,-0.663,102.114,over capacity,450,review high flow
+HCE-2026-05-12,RCC-01,Mill Creek Road,185,0+185.00,25yr,0.04,9.89,7.5,450,1,2.08,0.26,800.0,103.873,-0.933,102.123,over capacity,450,review high flow
+HCE-2026-05-12,RCC-01,Mill Creek Road,185,0+185.00,100yr,0.01,9.89,7.5,450,1,2.83,0.26,1088.5,104.392,-1.452,102.143,over capacity,450,review high flow
+HCE-2026-05-12,RCC-02,Mill Creek Road,420,0+420.00,2yr,0.5,12.42,12.0,600,1,1.47,0.46,319.6,102.637,-0.207,101.37,over capacity,600,review high flow
+HCE-2026-05-12,RCC-02,Mill Creek Road,420,0+420.00,10yr,0.1,12.42,12.0,600,1,2.14,0.46,465.2,102.986,-0.556,101.383,over capacity,600,review high flow
+HCE-2026-05-12,RCC-02,Mill Creek Road,420,0+420.00,25yr,0.04,12.42,12.0,600,1,2.62,0.46,569.6,103.237,-0.807,101.393,over capacity,600,review high flow
+HCE-2026-05-12,RCC-02,Mill Creek Road,420,0+420.00,100yr,0.01,12.42,12.0,600,1,3.57,0.46,776.1,103.733,-1.303,101.413,over capacity,600,review high flow
+HCE-2026-05-12,RCC-03,Mill Creek Road,645,0+645.00,2yr,0.5,14.85,13.5,750,1,1.77,0.72,245.8,102.105,-0.125,100.73,over capacity,900,review high flow
+HCE-2026-05-12,RCC-03,Mill Creek Road,645,0+645.00,10yr,0.1,14.85,13.5,750,1,2.56,0.72,355.6,102.434,-0.454,100.743,over capacity,900,review high flow
+HCE-2026-05-12,RCC-03,Mill Creek Road,645,0+645.00,25yr,0.04,14.85,13.5,750,1,3.15,0.72,437.5,102.68,-0.7,100.753,over capacity,900,review high flow
+HCE-2026-05-12,RCC-03,Mill Creek Road,645,0+645.00,100yr,0.01,14.85,13.5,750,1,4.28,0.72,594.4,103.151,-1.171,100.773,over capacity,900,review high flow
+HCE-2026-05-12,RCC-04,Mill Creek Road,910,0+910.00,2yr,0.5,8.68,15.0,900,1,1.12,0.99,113.1,101.032,0.258,100.09,over capacity,900,review high flow
+HCE-2026-05-12,RCC-04,Mill Creek Road,910,0+910.00,10yr,0.1,8.68,15.0,900,1,1.62,0.99,163.6,101.214,0.076,100.103,over capacity,900,review high flow
+HCE-2026-05-12,RCC-04,Mill Creek Road,910,0+910.00,25yr,0.04,8.68,15.0,900,1,1.99,0.99,201.0,101.349,-0.059,100.113,over capacity,900,review high flow
+HCE-2026-05-12,RCC-04,Mill Creek Road,910,0+910.00,100yr,0.01,8.68,15.0,900,1,2.7,0.99,272.7,101.607,-0.317,100.133,over capacity,900,review high flow
+HCE-2026-05-12,RCC-05,Mill Creek Road,1180,1+180.00,2yr,0.5,10.93,12.0,525,1,1.3,0.35,371.4,100.841,-0.246,99.64,over capacity,525,review high flow
+HCE-2026-05-12,RCC-05,Mill Creek Road,1180,1+180.00,10yr,0.1,10.93,12.0,525,1,1.88,0.35,537.1,101.189,-0.594,99.653,over capacity,525,review high flow
+HCE-2026-05-12,RCC-05,Mill Creek Road,1180,1+180.00,25yr,0.04,10.93,12.0,525,1,2.31,0.35,660.0,101.447,-0.852,99.663,over capacity,525,review high flow
+HCE-2026-05-12,RCC-05,Mill Creek Road,1180,1+180.00,100yr,0.01,10.93,12.0,525,1,3.14,0.35,897.1,101.945,-1.35,99.683,over capacity,525,review high flow
+HCE-2026-05-12,RCC-06,Old Quarry Lane,1495,1+495.00,2yr,0.5,14.17,16.5,600,1,1.67,0.47,355.3,100.183,-0.293,98.8,over capacity,750,review high flow
+HCE-2026-05-12,RCC-06,Old Quarry Lane,1495,1+495.00,10yr,0.1,14.17,16.5,600,1,2.42,0.47,514.9,100.566,-0.676,98.814,over capacity,750,review high flow
+HCE-2026-05-12,RCC-06,Old Quarry Lane,1495,1+495.00,25yr,0.04,14.17,16.5,600,1,2.97,0.47,631.9,100.847,-0.957,98.823,over capacity,750,review high flow
+HCE-2026-05-12,RCC-06,Old Quarry Lane,1495,1+495.00,100yr,0.01,14.17,16.5,600,1,4.03,0.47,857.4,101.388,-1.498,98.843,over capacity,750,review high flow
+HCE-2026-05-12,RCC-07,Old Quarry Lane,1760,1+760.00,2yr,0.5,16.82,6.0,600,2,1.96,0.9,217.8,99.023,0.037,97.95,over capacity,600,review high flow
+HCE-2026-05-12,RCC-07,Old Quarry Lane,1760,1+760.00,10yr,0.1,16.82,6.0,600,2,2.84,0.9,315.6,99.257,-0.197,97.963,over capacity,600,review high flow
+HCE-2026-05-12,RCC-07,Old Quarry Lane,1760,1+760.00,25yr,0.04,16.82,6.0,600,2,3.49,0.9,387.8,99.431,-0.371,97.973,over capacity,600,review high flow
+HCE-2026-05-12,RCC-07,Old Quarry Lane,1760,1+760.00,100yr,0.01,16.82,6.0,600,2,4.74,0.9,526.7,99.764,-0.704,97.993,over capacity,600,review high flow
+HCE-2026-05-12,RCC-08,Old Quarry Lane,1995,1+995.00,2yr,0.5,10.53,10.5,900,1,1.32,0.89,148.3,98.779,0.131,97.38,over capacity,900,review high flow
+HCE-2026-05-12,RCC-08,Old Quarry Lane,1995,1+995.00,10yr,0.1,10.53,10.5,900,1,1.91,0.89,214.6,99.018,-0.108,97.394,over capacity,900,review high flow
+HCE-2026-05-12,RCC-08,Old Quarry Lane,1995,1+995.00,25yr,0.04,10.53,10.5,900,1,2.35,0.89,264.0,99.195,-0.285,97.403,over capacity,900,review high flow
+HCE-2026-05-12,RCC-08,Old Quarry Lane,1995,1+995.00,100yr,0.01,10.53,10.5,900,1,3.2,0.89,359.6,99.54,-0.63,97.423,over capacity,900,review high flow
+HCE-2026-05-12,RCC-09,Old Quarry Lane,2260,2+260.00,2yr,0.5,13.0,12.0,750,1,1.56,0.71,219.7,98.387,-0.047,97.14,over capacity,750,review high flow
+HCE-2026-05-12,RCC-09,Old Quarry Lane,2260,2+260.00,10yr,0.1,13.0,12.0,750,1,2.27,0.71,319.7,98.687,-0.347,97.153,over capacity,750,review high flow
+HCE-2026-05-12,RCC-09,Old Quarry Lane,2260,2+260.00,25yr,0.04,13.0,12.0,750,1,2.79,0.71,393.0,98.906,-0.566,97.163,over capacity,750,review high flow
+HCE-2026-05-12,RCC-09,Old Quarry Lane,2260,2+260.00,100yr,0.01,13.0,12.0,750,1,3.79,0.71,533.8,99.329,-0.989,97.183,over capacity,750,review high flow
+HCE-2026-05-12,RCC-10,County Road 24,2545,2+545.00,2yr,0.5,16.39,7.5,1200,1,2.02,1.77,114.1,98.208,0.222,96.91,over capacity,1200,review high flow
+HCE-2026-05-12,RCC-10,County Road 24,2545,2+545.00,10yr,0.1,16.39,7.5,1200,1,2.93,1.77,165.5,98.454,-0.024,96.924,over capacity,1200,review high flow
+HCE-2026-05-12,RCC-10,County Road 24,2545,2+545.00,25yr,0.04,16.39,7.5,1200,1,3.59,1.77,202.8,98.633,-0.203,96.933,over capacity,1200,review high flow
+HCE-2026-05-12,RCC-10,County Road 24,2545,2+545.00,100yr,0.01,16.39,7.5,1200,1,4.89,1.77,276.3,98.986,-0.556,96.953,over capacity,1200,review high flow
+HCE-2026-05-12,RCC-11,County Road 24,2875,2+875.00,2yr,0.5,10.15,10.5,750,1,1.25,0.71,176.1,97.366,0.084,96.19,over capacity,900,review high flow
+HCE-2026-05-12,RCC-11,County Road 24,2875,2+875.00,10yr,0.1,10.15,10.5,750,1,1.81,0.71,254.9,97.602,-0.152,96.204,over capacity,900,review high flow
+HCE-2026-05-12,RCC-11,County Road 24,2875,2+875.00,25yr,0.04,10.15,10.5,750,1,2.23,0.71,314.1,97.78,-0.33,96.213,over capacity,900,review high flow
+HCE-2026-05-12,RCC-11,County Road 24,2875,2+875.00,100yr,0.01,10.15,10.5,750,1,3.03,0.71,426.8,98.118,-0.668,96.233,over capacity,900,review high flow
+HCE-2026-05-12,RCC-12,County Road 24,3190,3+190.00,2yr,0.5,13.12,15.0,600,1,1.55,0.45,344.4,97.047,-0.267,95.76,over capacity,600,review high flow
+HCE-2026-05-12,RCC-12,County Road 24,3190,3+190.00,10yr,0.1,13.12,15.0,600,1,2.25,0.45,500.0,97.42,-0.64,95.773,over capacity,600,review high flow
+HCE-2026-05-12,RCC-12,County Road 24,3190,3+190.00,25yr,0.04,13.12,15.0,600,1,2.76,0.45,613.3,97.692,-0.912,95.783,over capacity,600,review high flow
+HCE-2026-05-12,RCC-12,County Road 24,3190,3+190.00,100yr,0.01,13.12,15.0,600,1,3.75,0.45,833.3,98.22,-1.44,95.803,over capacity,600,review high flow
+HCE-2026-05-12,RCC-13,County Road 24,3475,3+475.00,2yr,0.5,15.79,10.5,450,1,1.82,0.26,700.0,,,,over capacity,450,low - outlet blocked
+HCE-2026-05-12,RCC-13,County Road 24,3475,3+475.00,10yr,0.1,15.79,10.5,450,1,2.64,0.26,1015.4,,,,over capacity,450,low - outlet blocked
+HCE-2026-05-12,RCC-13,County Road 24,3475,3+475.00,25yr,0.04,15.79,10.5,450,1,3.24,,,,,,outlet obscured,450,low - outlet blocked
+HCE-2026-05-12,RCC-13,County Road 24,3475,3+475.00,100yr,0.01,15.79,10.5,450,1,4.4,,,,,,outlet obscured,450,low - outlet blocked
+HCE-2026-05-12,RCC-14,Hollow Bend Road,3785,3+785.00,2yr,0.5,10.25,7.5,750,1,1.26,0.73,172.6,95.965,0.095,94.77,over capacity,750,review high flow
+HCE-2026-05-12,RCC-14,Hollow Bend Road,3785,3+785.00,10yr,0.1,10.25,7.5,750,1,1.83,0.73,250.7,96.2,-0.14,94.784,over capacity,750,review high flow
+HCE-2026-05-12,RCC-14,Hollow Bend Road,3785,3+785.00,25yr,0.04,10.25,7.5,750,1,2.25,0.73,308.2,96.372,-0.312,94.793,over capacity,750,review high flow
+HCE-2026-05-12,RCC-14,Hollow Bend Road,3785,3+785.00,100yr,0.01,10.25,7.5,750,1,3.06,0.73,419.2,96.705,-0.645,94.813,over capacity,750,review high flow
+HCE-2026-05-12,RCC-15,Hollow Bend Road,4105,4+105.00,2yr,0.5,13.63,7.5,900,1,1.66,1.05,158.1,95.464,0.096,94.06,over capacity,1050,review high flow
+HCE-2026-05-12,RCC-15,Hollow Bend Road,4105,4+105.00,10yr,0.1,13.63,7.5,900,1,2.41,1.05,229.5,95.721,-0.161,94.073,over capacity,1050,review high flow
+HCE-2026-05-12,RCC-15,Hollow Bend Road,4105,4+105.00,25yr,0.04,13.63,7.5,900,1,2.96,1.05,281.9,95.91,-0.35,94.083,over capacity,1050,review high flow
+HCE-2026-05-12,RCC-15,Hollow Bend Road,4105,4+105.00,100yr,0.01,13.63,7.5,900,1,4.02,1.05,382.9,96.273,-0.713,94.103,over capacity,1050,review high flow
+HCE-2026-05-12,RCC-16,Hollow Bend Road,4380,4+380.00,2yr,0.5,17.1,12.0,1500,1,2.15,2.77,77.6,95.301,0.409,93.87,within capacity,1500,normal
+HCE-2026-05-12,RCC-16,Hollow Bend Road,4380,4+380.00,10yr,0.1,17.1,12.0,1500,1,3.12,2.77,112.6,95.511,0.199,93.883,over capacity,1500,review high flow
+HCE-2026-05-12,RCC-16,Hollow Bend Road,4380,4+380.00,25yr,0.04,17.1,12.0,1500,1,3.83,2.77,138.3,95.665,0.045,93.893,over capacity,1500,review high flow
+HCE-2026-05-12,RCC-16,Hollow Bend Road,4380,4+380.00,100yr,0.01,17.1,12.0,1500,1,5.21,2.77,188.1,95.964,-0.254,93.913,over capacity,1500,review high flow
+HCE-2026-05-12,RCC-17,Hollow Bend Road,4695,4+695.00,2yr,0.5,10.17,16.5,600,1,1.23,0.47,261.7,94.268,-0.068,93.11,over capacity,750,review high flow
+HCE-2026-05-12,RCC-17,Hollow Bend Road,4695,4+695.00,10yr,0.1,10.17,16.5,600,1,1.78,0.47,378.7,94.549,-0.349,93.124,over capacity,750,review high flow
+HCE-2026-05-12,RCC-17,Hollow Bend Road,4695,4+695.00,25yr,0.04,10.17,16.5,600,1,2.18,0.47,463.8,94.753,-0.553,93.133,over capacity,750,review high flow
+HCE-2026-05-12,RCC-17,Hollow Bend Road,4695,4+695.00,100yr,0.01,10.17,16.5,600,1,2.97,0.47,631.9,95.157,-0.957,93.153,over capacity,750,review high flow
+HCE-2026-05-12,RCC-18,Hollow Bend Road,4975,4+975.00,2yr,0.5,13.69,16.5,1200,1,1.72,1.57,109.6,94.116,0.244,92.45,over capacity,1200,review high flow
+HCE-2026-05-12,RCC-18,Hollow Bend Road,4975,4+975.00,10yr,0.1,13.69,16.5,1200,1,2.5,1.57,159.2,94.354,0.006,92.463,over capacity,1200,review high flow
+HCE-2026-05-12,RCC-18,Hollow Bend Road,4975,4+975.00,25yr,0.04,13.69,16.5,1200,1,3.06,1.57,194.9,94.526,-0.166,92.473,over capacity,1200,review high flow
+HCE-2026-05-12,RCC-18,Hollow Bend Road,4975,4+975.00,100yr,0.01,13.69,16.5,1200,1,4.17,1.57,265.6,94.865,-0.505,92.493,over capacity,1200,review high flow

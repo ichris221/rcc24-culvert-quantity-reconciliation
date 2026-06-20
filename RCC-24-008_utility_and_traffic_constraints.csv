@@ -1,0 +1,91 @@
+record_id,culvert_id,road_name,station_m,station_label,record_type,utility_type,owner,location_relative_to_culvert,depth_or_clearance_m,conflict_quantity,protection_length_m,estimated_allowance_gbp,outage_constraint,traffic_control_window,max_single_lane_closure_hours,school_bus_restriction,status_note
+UT-RCC-01-01,RCC-01,Mill Creek Road,185,0+185.00,utility,water_main,North Valley Water,left verge,0.77,0,,0,none,09:00-15:00,6,,no conflict noted
+UT-RCC-01-02,RCC-01,Mill Creek Road,185,0+185.00,utility,fiber_duct,Pioneer Fiber,right verge,0.89,0,,0,none,09:00-15:00,6,,no conflict noted
+UT-RCC-01-03,RCC-01,Mill Creek Road,185,0+185.00,utility,power_overhead,Riverton Electric,right shoulder,1.01,0,,0,none,09:00-15:00,6,,no conflict noted
+UT-RCC-01-04,RCC-01,Mill Creek Road,185,0+185.00,utility,gas_service,County Gas Co.,ditch crossing,1.13,0,,0,none,09:00-15:00,6,,no conflict noted
+UT-RCC-02-01,RCC-02,Mill Creek Road,420,0+420.00,utility,water_main,North Valley Water,left verge,,1,19.6,,none,09:00-15:00,6,,pot-hole required
+UT-RCC-02-02,RCC-02,Mill Creek Road,420,0+420.00,utility,fiber_duct,Pioneer Fiber,right verge,0.77,0,,0,none,09:00-15:00,6,,no conflict noted
+UT-RCC-02-03,RCC-02,Mill Creek Road,420,0+420.00,utility,power_overhead,Riverton Electric,right shoulder,0.89,0,,0,none,09:00-15:00,6,,no conflict noted
+UT-RCC-02-04,RCC-02,Mill Creek Road,420,0+420.00,utility,gas_service,County Gas Co.,ditch crossing,1.01,0,,0,none,09:00-15:00,6,,no conflict noted
+UT-RCC-03-01,RCC-03,Mill Creek Road,645,0+645.00,utility,water_main,North Valley Water,left verge,0.69,0,,0,none,09:00-15:00,6,,no conflict noted
+UT-RCC-03-02,RCC-03,Mill Creek Road,645,0+645.00,utility,fiber_duct,Pioneer Fiber,right verge,0.81,0,,0,none,09:00-15:00,6,,no conflict noted
+UT-RCC-03-03,RCC-03,Mill Creek Road,645,0+645.00,utility,power_overhead,Riverton Electric,right shoulder,0.93,0,,0,none,09:00-15:00,6,,no conflict noted
+UT-RCC-03-04,RCC-03,Mill Creek Road,645,0+645.00,utility,gas_service,County Gas Co.,ditch crossing,1.05,0,,0,none,09:00-15:00,6,,no conflict noted
+UT-RCC-04-01,RCC-04,Mill Creek Road,910,0+910.00,utility,water_main,North Valley Water,left verge,0.65,0,,0,none,09:00-15:00,6,,no conflict noted
+UT-RCC-04-02,RCC-04,Mill Creek Road,910,0+910.00,utility,fiber_duct,Pioneer Fiber,right verge,0.77,0,,0,none,09:00-15:00,6,,no conflict noted
+UT-RCC-04-03,RCC-04,Mill Creek Road,910,0+910.00,utility,power_overhead,Riverton Electric,roadside pole line,overhead,1,,0,clearance watch required,09:00-15:00,6,,flag overhead plant
+UT-RCC-04-04,RCC-04,Mill Creek Road,910,0+910.00,utility,gas_service,County Gas Co.,ditch crossing,1.01,0,,0,none,09:00-15:00,6,,no conflict noted
+UT-RCC-05-01,RCC-05,Mill Creek Road,1180,1+180.00,utility,water_main,North Valley Water,left verge,0.81,0,,0,none,09:00-15:00,6,,no conflict noted
+UT-RCC-05-02,RCC-05,Mill Creek Road,1180,1+180.00,utility,fiber_duct,Pioneer Fiber,right verge,0.93,0,,0,none,09:00-15:00,6,,no conflict noted
+UT-RCC-05-03,RCC-05,Mill Creek Road,1180,1+180.00,utility,power_overhead,Riverton Electric,right shoulder,1.05,0,,0,none,09:00-15:00,6,,no conflict noted
+UT-RCC-05-04,RCC-05,Mill Creek Road,1180,1+180.00,utility,gas_service,County Gas Co.,private entrance,,1,,,unknown,09:00-15:00,6,,owner records missing
+UT-RCC-06-01,RCC-06,Old Quarry Lane,1495,1+495.00,utility,water_main,North Valley Water,left verge,0.81,0,,0,none,07:00-17:00,6,,no conflict noted
+UT-RCC-06-02,RCC-06,Old Quarry Lane,1495,1+495.00,utility,fiber_duct,Pioneer Fiber,right shoulder,0.18,1,20.4,2500,none,07:00-17:00,6,,protect in place
+UT-RCC-06-03,RCC-06,Old Quarry Lane,1495,1+495.00,utility,power_overhead,Riverton Electric,right shoulder,1.05,0,,0,none,07:00-17:00,6,,no conflict noted
+UT-RCC-06-04,RCC-06,Old Quarry Lane,1495,1+495.00,utility,gas_service,County Gas Co.,ditch crossing,1.17,0,,0,none,07:00-17:00,6,,no conflict noted
+UT-RCC-07-01,RCC-07,Old Quarry Lane,1760,1+760.00,utility,water_main,North Valley Water,left verge,0.77,0,,0,none,07:00-17:00,8,,no conflict noted
+UT-RCC-07-02,RCC-07,Old Quarry Lane,1760,1+760.00,utility,fiber_duct,Pioneer Fiber,right verge,0.89,0,,0,none,07:00-17:00,8,,no conflict noted
+UT-RCC-07-03,RCC-07,Old Quarry Lane,1760,1+760.00,utility,power_overhead,Riverton Electric,right shoulder,1.01,0,,0,none,07:00-17:00,8,,no conflict noted
+UT-RCC-07-04,RCC-07,Old Quarry Lane,1760,1+760.00,utility,gas_service,County Gas Co.,ditch crossing,1.13,0,,0,none,07:00-17:00,8,,no conflict noted
+UT-RCC-08-01,RCC-08,Old Quarry Lane,1995,1+995.00,utility,water_main,North Valley Water,left verge,,1,23.5,,none,07:00-17:00,6,,pot-hole required
+UT-RCC-08-02,RCC-08,Old Quarry Lane,1995,1+995.00,utility,fiber_duct,Pioneer Fiber,right verge,0.77,0,,0,none,07:00-17:00,6,,no conflict noted
+UT-RCC-08-03,RCC-08,Old Quarry Lane,1995,1+995.00,utility,power_overhead,Riverton Electric,right shoulder,0.89,0,,0,none,07:00-17:00,6,,no conflict noted
+UT-RCC-08-04,RCC-08,Old Quarry Lane,1995,1+995.00,utility,gas_service,County Gas Co.,ditch crossing,1.01,0,,0,none,07:00-17:00,6,,no conflict noted
+UT-RCC-09-01,RCC-09,Old Quarry Lane,2260,2+260.00,utility,water_main,North Valley Water,left verge,0.89,0,,0,none,07:00-17:00,6,,no conflict noted
+UT-RCC-09-02,RCC-09,Old Quarry Lane,2260,2+260.00,utility,fiber_duct,Pioneer Fiber,right verge,1.01,0,,0,none,07:00-17:00,6,,no conflict noted
+UT-RCC-09-03,RCC-09,Old Quarry Lane,2260,2+260.00,utility,power_overhead,Riverton Electric,right shoulder,1.13,0,,0,none,07:00-17:00,6,,no conflict noted
+UT-RCC-09-04,RCC-09,Old Quarry Lane,2260,2+260.00,utility,gas_service,County Gas Co.,ditch crossing,1.25,0,,0,none,07:00-17:00,6,,no conflict noted
+UT-RCC-10-01,RCC-10,County Road 24,2545,2+545.00,utility,water_main,North Valley Water,left verge,0.81,0,,0,none,09:00-15:00,6,avoid 07:30-08:30 and 15:00-16:00,no conflict noted
+UT-RCC-10-02,RCC-10,County Road 24,2545,2+545.00,utility,fiber_duct,Pioneer Fiber,right verge,0.93,0,,0,none,09:00-15:00,6,avoid 07:30-08:30 and 15:00-16:00,no conflict noted
+UT-RCC-10-03,RCC-10,County Road 24,2545,2+545.00,utility,power_overhead,Riverton Electric,roadside pole line,overhead,1,,0,clearance watch required,09:00-15:00,6,avoid 07:30-08:30 and 15:00-16:00,flag overhead plant
+UT-RCC-10-04,RCC-10,County Road 24,2545,2+545.00,utility,gas_service,County Gas Co.,ditch crossing,1.17,0,,0,none,09:00-15:00,6,avoid 07:30-08:30 and 15:00-16:00,no conflict noted
+UT-RCC-11-01,RCC-11,County Road 24,2875,2+875.00,utility,water_main,North Valley Water,left verge,0.85,0,,0,none,09:00-15:00,6,avoid 07:30-08:30 and 15:00-16:00,no conflict noted
+UT-RCC-11-02,RCC-11,County Road 24,2875,2+875.00,utility,fiber_duct,Pioneer Fiber,right shoulder,0.18,1,24.8,2500,none,09:00-15:00,6,avoid 07:30-08:30 and 15:00-16:00,protect in place
+UT-RCC-11-03,RCC-11,County Road 24,2875,2+875.00,utility,power_overhead,Riverton Electric,right shoulder,1.09,0,,0,none,09:00-15:00,6,avoid 07:30-08:30 and 15:00-16:00,no conflict noted
+UT-RCC-11-04,RCC-11,County Road 24,2875,2+875.00,utility,gas_service,County Gas Co.,ditch crossing,1.21,0,,0,none,09:00-15:00,6,avoid 07:30-08:30 and 15:00-16:00,no conflict noted
+UT-RCC-12-01,RCC-12,County Road 24,3190,3+190.00,utility,water_main,North Valley Water,left verge,0.85,0,,0,none,09:00-15:00,6,avoid 07:30-08:30 and 15:00-16:00,no conflict noted
+UT-RCC-12-02,RCC-12,County Road 24,3190,3+190.00,utility,fiber_duct,Pioneer Fiber,right verge,0.97,0,,0,none,09:00-15:00,6,avoid 07:30-08:30 and 15:00-16:00,no conflict noted
+UT-RCC-12-03,RCC-12,County Road 24,3190,3+190.00,utility,power_overhead,Riverton Electric,right shoulder,1.09,0,,0,none,09:00-15:00,6,avoid 07:30-08:30 and 15:00-16:00,no conflict noted
+UT-RCC-12-04,RCC-12,County Road 24,3190,3+190.00,utility,gas_service,County Gas Co.,private entrance,,1,,,unknown,09:00-15:00,6,avoid 07:30-08:30 and 15:00-16:00,owner records missing
+UT-RCC-13-01,RCC-13,County Road 24,3475,3+475.00,utility,water_main,North Valley Water,left verge,0.77,0,,0,none,09:00-15:00,6,avoid 07:30-08:30 and 15:00-16:00,no conflict noted
+UT-RCC-13-02,RCC-13,County Road 24,3475,3+475.00,utility,fiber_duct,Pioneer Fiber,right verge,0.89,0,,0,none,09:00-15:00,6,avoid 07:30-08:30 and 15:00-16:00,no conflict noted
+UT-RCC-13-03,RCC-13,County Road 24,3475,3+475.00,utility,power_overhead,Riverton Electric,right shoulder,1.01,0,,0,none,09:00-15:00,6,avoid 07:30-08:30 and 15:00-16:00,no conflict noted
+UT-RCC-13-04,RCC-13,County Road 24,3475,3+475.00,utility,gas_service,County Gas Co.,ditch crossing,1.13,0,,0,none,09:00-15:00,6,avoid 07:30-08:30 and 15:00-16:00,no conflict noted
+UT-RCC-14-01,RCC-14,Hollow Bend Road,3785,3+785.00,utility,water_main,North Valley Water,left verge,,1,22.7,,none,07:00-17:00,6,,pot-hole required
+UT-RCC-14-02,RCC-14,Hollow Bend Road,3785,3+785.00,utility,fiber_duct,Pioneer Fiber,right verge,0.97,0,,0,none,07:00-17:00,6,,no conflict noted
+UT-RCC-14-03,RCC-14,Hollow Bend Road,3785,3+785.00,utility,power_overhead,Riverton Electric,right shoulder,1.09,0,,0,none,07:00-17:00,6,,no conflict noted
+UT-RCC-14-04,RCC-14,Hollow Bend Road,3785,3+785.00,utility,gas_service,County Gas Co.,ditch crossing,1.21,0,,0,none,07:00-17:00,6,,no conflict noted
+UT-RCC-15-01,RCC-15,Hollow Bend Road,4105,4+105.00,utility,water_main,North Valley Water,left verge,0.77,0,,0,none,07:00-17:00,8,,no conflict noted
+UT-RCC-15-02,RCC-15,Hollow Bend Road,4105,4+105.00,utility,fiber_duct,Pioneer Fiber,right verge,0.89,0,,0,none,07:00-17:00,8,,no conflict noted
+UT-RCC-15-03,RCC-15,Hollow Bend Road,4105,4+105.00,utility,power_overhead,Riverton Electric,right shoulder,1.01,0,,0,none,07:00-17:00,8,,no conflict noted
+UT-RCC-15-04,RCC-15,Hollow Bend Road,4105,4+105.00,utility,gas_service,County Gas Co.,ditch crossing,1.13,0,,0,none,07:00-17:00,8,,no conflict noted
+UT-RCC-16-01,RCC-16,Hollow Bend Road,4380,4+380.00,utility,water_main,North Valley Water,left verge,0.85,0,,0,none,07:00-17:00,6,,no conflict noted
+UT-RCC-16-02,RCC-16,Hollow Bend Road,4380,4+380.00,utility,fiber_duct,Pioneer Fiber,right verge,0.97,0,,0,none,07:00-17:00,6,,no conflict noted
+UT-RCC-16-03,RCC-16,Hollow Bend Road,4380,4+380.00,utility,power_overhead,Riverton Electric,roadside pole line,overhead,1,,0,clearance watch required,07:00-17:00,6,,flag overhead plant
+UT-RCC-16-04,RCC-16,Hollow Bend Road,4380,4+380.00,utility,gas_service,County Gas Co.,ditch crossing,1.21,0,,0,none,07:00-17:00,6,,no conflict noted
+UT-RCC-17-01,RCC-17,Hollow Bend Road,4695,4+695.00,utility,water_main,North Valley Water,left verge,0.85,0,,0,none,07:00-17:00,6,,no conflict noted
+UT-RCC-17-02,RCC-17,Hollow Bend Road,4695,4+695.00,utility,fiber_duct,Pioneer Fiber,right shoulder,0.18,1,19.0,2500,none,07:00-17:00,6,,protect in place
+UT-RCC-17-03,RCC-17,Hollow Bend Road,4695,4+695.00,utility,power_overhead,Riverton Electric,right shoulder,1.09,0,,0,none,07:00-17:00,6,,no conflict noted
+UT-RCC-17-04,RCC-17,Hollow Bend Road,4695,4+695.00,utility,gas_service,County Gas Co.,ditch crossing,1.21,0,,0,none,07:00-17:00,6,,no conflict noted
+UT-RCC-18-01,RCC-18,Hollow Bend Road,4975,4+975.00,utility,water_main,North Valley Water,left verge,0.85,0,,0,none,07:00-17:00,8,,no conflict noted
+UT-RCC-18-02,RCC-18,Hollow Bend Road,4975,4+975.00,utility,fiber_duct,Pioneer Fiber,right verge,0.97,0,,0,none,07:00-17:00,8,,no conflict noted
+UT-RCC-18-03,RCC-18,Hollow Bend Road,4975,4+975.00,utility,power_overhead,Riverton Electric,right shoulder,1.09,0,,0,none,07:00-17:00,8,,no conflict noted
+UT-RCC-18-04,RCC-18,Hollow Bend Road,4975,4+975.00,utility,gas_service,County Gas Co.,ditch crossing,1.21,0,,0,none,07:00-17:00,8,,no conflict noted
+TR-RCC-01-01,RCC-01,Mill Creek Road,185,0+185.00,traffic_control,,Riverton County Roads,roadway,,1,,2400,,09:00-15:00,6,,traffic-control bid item
+TR-RCC-02-01,RCC-02,Mill Creek Road,420,0+420.00,traffic_control,,Riverton County Roads,roadway,,1,,2400,,09:00-15:00,6,,traffic-control bid item
+TR-RCC-03-01,RCC-03,Mill Creek Road,645,0+645.00,traffic_control,,Riverton County Roads,roadway,,1,,2400,,09:00-15:00,6,,traffic-control bid item
+TR-RCC-04-01,RCC-04,Mill Creek Road,910,0+910.00,traffic_control,,Riverton County Roads,roadway,,1,,2400,,09:00-15:00,6,,traffic-control bid item
+TR-RCC-05-01,RCC-05,Mill Creek Road,1180,1+180.00,traffic_control,,Riverton County Roads,roadway,,1,,2400,,09:00-15:00,6,,traffic-control bid item
+TR-RCC-06-01,RCC-06,Old Quarry Lane,1495,1+495.00,traffic_control,,Riverton County Roads,roadway,,1,,2400,,07:00-17:00,10,,traffic-control bid item
+TR-RCC-07-01,RCC-07,Old Quarry Lane,1760,1+760.00,traffic_control,,Riverton County Roads,roadway,,1,,2400,,07:00-17:00,10,,traffic-control bid item
+TR-RCC-08-01,RCC-08,Old Quarry Lane,1995,1+995.00,traffic_control,,Riverton County Roads,roadway,,1,,2400,,07:00-17:00,10,,traffic-control bid item
+TR-RCC-09-01,RCC-09,Old Quarry Lane,2260,2+260.00,traffic_control,,Riverton County Roads,roadway,,1,,2400,,07:00-17:00,10,,traffic-control bid item
+TR-RCC-10-01,RCC-10,County Road 24,2545,2+545.00,traffic_control,,Riverton County Roads,roadway,,1,,3200,,09:00-15:00,6,avoid 07:30-08:30 and 15:00-16:00,traffic-control bid item
+TR-RCC-11-01,RCC-11,County Road 24,2875,2+875.00,traffic_control,,Riverton County Roads,roadway,,1,,3200,,09:00-15:00,6,avoid 07:30-08:30 and 15:00-16:00,traffic-control bid item
+TR-RCC-12-01,RCC-12,County Road 24,3190,3+190.00,traffic_control,,Riverton County Roads,roadway,,1,,3200,,09:00-15:00,6,avoid 07:30-08:30 and 15:00-16:00,traffic-control bid item
+TR-RCC-13-01,RCC-13,County Road 24,3475,3+475.00,traffic_control,,Riverton County Roads,roadway,,1,,3200,,09:00-15:00,6,avoid 07:30-08:30 and 15:00-16:00,traffic-control bid item
+TR-RCC-14-01,RCC-14,Hollow Bend Road,3785,3+785.00,traffic_control,,Riverton County Roads,roadway,,1,,2400,,07:00-17:00,10,,traffic-control bid item
+TR-RCC-15-01,RCC-15,Hollow Bend Road,4105,4+105.00,traffic_control,,Riverton County Roads,roadway,,1,,2400,,07:00-17:00,10,,traffic-control bid item
+TR-RCC-16-01,RCC-16,Hollow Bend Road,4380,4+380.00,traffic_control,,Riverton County Roads,roadway,,1,,2400,,07:00-17:00,10,,traffic-control bid item
+TR-RCC-17-01,RCC-17,Hollow Bend Road,4695,4+695.00,traffic_control,,Riverton County Roads,roadway,,1,,2400,,07:00-17:00,10,,traffic-control bid item
+TR-RCC-18-01,RCC-18,Hollow Bend Road,4975,4+975.00,traffic_control,,Riverton County Roads,roadway,,1,,2400,,07:00-17:00,10,,traffic-control bid item
